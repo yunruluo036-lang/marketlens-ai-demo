@@ -1,0 +1,109 @@
+fee,rule,reference,block,mean,lower,upper,status
+0.0,Always Abstain,Ensemble EU,6,0.009524575956419461,,,insufficient contiguous coverage
+0.0,Always Abstain,Ensemble EU,12,0.009524575956419461,,,insufficient contiguous coverage
+0.0,Always Abstain,Ensemble EU,24,0.009524575956419461,,,insufficient contiguous coverage
+0.0,Ensemble EU,Always Abstain,6,-0.009524575956419461,,,insufficient contiguous coverage
+0.0,Ensemble EU,Always Abstain,12,-0.009524575956419461,,,insufficient contiguous coverage
+0.0,Ensemble EU,Always Abstain,24,-0.009524575956419461,,,insufficient contiguous coverage
+0.0,Gradient Boosting EU,Ensemble EU,6,0.005931657793735298,,,insufficient contiguous coverage
+0.0,Gradient Boosting EU,Ensemble EU,12,0.005931657793735298,,,insufficient contiguous coverage
+0.0,Gradient Boosting EU,Ensemble EU,24,0.005931657793735298,,,insufficient contiguous coverage
+0.0,Gradient Boosting EU,Always Abstain,6,-0.003592918162684165,,,insufficient contiguous coverage
+0.0,Gradient Boosting EU,Always Abstain,12,-0.003592918162684165,,,insufficient contiguous coverage
+0.0,Gradient Boosting EU,Always Abstain,24,-0.003592918162684165,,,insufficient contiguous coverage
+0.0,Logistic EU,Ensemble EU,6,0.0020632660641327198,,,insufficient contiguous coverage
+0.0,Logistic EU,Ensemble EU,12,0.0020632660641327198,,,insufficient contiguous coverage
+0.0,Logistic EU,Ensemble EU,24,0.0020632660641327198,,,insufficient contiguous coverage
+0.0,Logistic EU,Always Abstain,6,-0.007461309892286741,,,insufficient contiguous coverage
+0.0,Logistic EU,Always Abstain,12,-0.007461309892286741,,,insufficient contiguous coverage
+0.0,Logistic EU,Always Abstain,24,-0.007461309892286741,,,insufficient contiguous coverage
+0.0,Market EU,Ensemble EU,6,0.013453014733193016,,,insufficient contiguous coverage
+0.0,Market EU,Ensemble EU,12,0.013453014733193016,,,insufficient contiguous coverage
+0.0,Market EU,Ensemble EU,24,0.013453014733193016,,,insufficient contiguous coverage
+0.0,Market EU,Always Abstain,6,0.003928438776773555,,,insufficient contiguous coverage
+0.0,Market EU,Always Abstain,12,0.003928438776773555,,,insufficient contiguous coverage
+0.0,Market EU,Always Abstain,24,0.003928438776773555,,,insufficient contiguous coverage
+0.0,Maxmin EU,Ensemble EU,6,0.010455614708431349,,,insufficient contiguous coverage
+0.0,Maxmin EU,Ensemble EU,12,0.010455614708431349,,,insufficient contiguous coverage
+0.0,Maxmin EU,Ensemble EU,24,0.010455614708431349,,,insufficient contiguous coverage
+0.0,Maxmin EU,Always Abstain,6,0.0009310387520118854,,,insufficient contiguous coverage
+0.0,Maxmin EU,Always Abstain,12,0.0009310387520118854,,,insufficient contiguous coverage
+0.0,Maxmin EU,Always Abstain,24,0.0009310387520118854,,,insufficient contiguous coverage
+0.0,Minimax Regret,Ensemble EU,6,0.004619908381824934,,,insufficient contiguous coverage
+0.0,Minimax Regret,Ensemble EU,12,0.004619908381824934,,,insufficient contiguous coverage
+0.0,Minimax Regret,Ensemble EU,24,0.004619908381824934,,,insufficient contiguous coverage
+0.0,Minimax Regret,Always Abstain,6,-0.004904667574594527,,,insufficient contiguous coverage
+0.0,Minimax Regret,Always Abstain,12,-0.004904667574594527,,,insufficient contiguous coverage
+0.0,Minimax Regret,Always Abstain,24,-0.004904667574594527,,,insufficient contiguous coverage
+0.02,Always Abstain,Ensemble EU,6,0.013149684288721064,,,insufficient contiguous coverage
+0.02,Always Abstain,Ensemble EU,12,0.013149684288721064,,,insufficient contiguous coverage
+0.02,Always Abstain,Ensemble EU,24,0.013149684288721064,,,insufficient contiguous coverage
+0.02,Ensemble EU,Always Abstain,6,-0.013149684288721064,,,insufficient contiguous coverage
+0.02,Ensemble EU,Always Abstain,12,-0.013149684288721064,,,insufficient contiguous coverage
+0.02,Ensemble EU,Always Abstain,24,-0.013149684288721064,,,insufficient contiguous coverage
+0.02,Gradient Boosting EU,Ensemble EU,6,-0.0062479881143989125,,,insufficient contiguous coverage
+0.02,Gradient Boosting EU,Ensemble EU,12,-0.0062479881143989125,,,insufficient contiguous coverage
+0.02,Gradient Boosting EU,Ensemble EU,24,-0.0062479881143989125,,,insufficient contiguous coverage
+0.02,Gradient Boosting EU,Always Abstain,6,-0.01939767240311998,,,insufficient contiguous coverage
+0.02,Gradient Boosting EU,Always Abstain,12,-0.01939767240311998,,,insufficient contiguous coverage
+0.02,Gradient Boosting EU,Always Abstain,24,-0.01939767240311998,,,insufficient contiguous coverage
+0.02,Logistic EU,Ensemble EU,6,-0.0029088770583137343,,,insufficient contiguous coverage
+0.02,Logistic EU,Ensemble EU,12,-0.0029088770583137343,,,insufficient contiguous coverage
+0.02,Logistic EU,Ensemble EU,24,-0.0029088770583137343,,,insufficient contiguous coverage
+0.02,Logistic EU,Always Abstain,6,-0.0160585613470348,,,insufficient contiguous coverage
+0.02,Logistic EU,Always Abstain,12,-0.0160585613470348,,,insufficient contiguous coverage
+0.02,Logistic EU,Always Abstain,24,-0.0160585613470348,,,insufficient contiguous coverage
+0.02,Market EU,Ensemble EU,6,0.014423672155503284,,,insufficient contiguous coverage
+0.02,Market EU,Ensemble EU,12,0.014423672155503284,,,insufficient contiguous coverage
+0.02,Market EU,Ensemble EU,24,0.014423672155503284,,,insufficient contiguous coverage
+0.02,Market EU,Always Abstain,6,0.0012739878667822199,,,insufficient contiguous coverage
+0.02,Market EU,Always Abstain,12,0.0012739878667822199,,,insufficient contiguous coverage
+0.02,Market EU,Always Abstain,24,0.0012739878667822199,,,insufficient contiguous coverage
+0.02,Maxmin EU,Ensemble EU,6,0.01392348644298626,,,insufficient contiguous coverage
+0.02,Maxmin EU,Ensemble EU,12,0.01392348644298626,,,insufficient contiguous coverage
+0.02,Maxmin EU,Ensemble EU,24,0.01392348644298626,,,insufficient contiguous coverage
+0.02,Maxmin EU,Always Abstain,6,0.0007738021542651968,,,insufficient contiguous coverage
+0.02,Maxmin EU,Always Abstain,12,0.0007738021542651968,,,insufficient contiguous coverage
+0.02,Maxmin EU,Always Abstain,24,0.0007738021542651968,,,insufficient contiguous coverage
+0.02,Minimax Regret,Ensemble EU,6,-0.0022619784573480258,,,insufficient contiguous coverage
+0.02,Minimax Regret,Ensemble EU,12,-0.0022619784573480258,,,insufficient contiguous coverage
+0.02,Minimax Regret,Ensemble EU,24,-0.0022619784573480258,,,insufficient contiguous coverage
+0.02,Minimax Regret,Always Abstain,6,-0.01541166274606909,,,insufficient contiguous coverage
+0.02,Minimax Regret,Always Abstain,12,-0.01541166274606909,,,insufficient contiguous coverage
+0.02,Minimax Regret,Always Abstain,24,-0.01541166274606909,,,insufficient contiguous coverage
+0.05,Always Abstain,Ensemble EU,6,0.008350872848830014,,,insufficient contiguous coverage
+0.05,Always Abstain,Ensemble EU,12,0.008350872848830014,,,insufficient contiguous coverage
+0.05,Always Abstain,Ensemble EU,24,0.008350872848830014,,,insufficient contiguous coverage
+0.05,Ensemble EU,Always Abstain,6,-0.008350872848830014,,,insufficient contiguous coverage
+0.05,Ensemble EU,Always Abstain,12,-0.008350872848830014,,,insufficient contiguous coverage
+0.05,Ensemble EU,Always Abstain,24,-0.008350872848830014,,,insufficient contiguous coverage
+0.05,Gradient Boosting EU,Ensemble EU,6,-0.024892905781849696,,,insufficient contiguous coverage
+0.05,Gradient Boosting EU,Ensemble EU,12,-0.024892905781849696,,,insufficient contiguous coverage
+0.05,Gradient Boosting EU,Ensemble EU,24,-0.024892905781849696,,,insufficient contiguous coverage
+0.05,Gradient Boosting EU,Always Abstain,6,-0.03324377863067971,,,insufficient contiguous coverage
+0.05,Gradient Boosting EU,Always Abstain,12,-0.03324377863067971,,,insufficient contiguous coverage
+0.05,Gradient Boosting EU,Always Abstain,24,-0.03324377863067971,,,insufficient contiguous coverage
+0.05,Logistic EU,Ensemble EU,6,0.002409310387520118,,,insufficient contiguous coverage
+0.05,Logistic EU,Ensemble EU,12,0.002409310387520118,,,insufficient contiguous coverage
+0.05,Logistic EU,Ensemble EU,24,0.002409310387520118,,,insufficient contiguous coverage
+0.05,Logistic EU,Always Abstain,6,-0.005941562461309893,,,insufficient contiguous coverage
+0.05,Logistic EU,Always Abstain,12,-0.005941562461309893,,,insufficient contiguous coverage
+0.05,Logistic EU,Always Abstain,24,-0.005941562461309893,,,insufficient contiguous coverage
+0.05,Market EU,Ensemble EU,6,0.008630060666088896,,,insufficient contiguous coverage
+0.05,Market EU,Ensemble EU,12,0.008630060666088896,,,insufficient contiguous coverage
+0.05,Market EU,Ensemble EU,24,0.008630060666088896,,,insufficient contiguous coverage
+0.05,Market EU,Always Abstain,6,0.00027918781725888315,,,insufficient contiguous coverage
+0.05,Market EU,Always Abstain,12,0.00027918781725888315,,,insufficient contiguous coverage
+0.05,Market EU,Always Abstain,24,0.00027918781725888315,,,insufficient contiguous coverage
+0.05,Maxmin EU,Ensemble EU,6,0.00826977838306302,,,insufficient contiguous coverage
+0.05,Maxmin EU,Ensemble EU,12,0.00826977838306302,,,insufficient contiguous coverage
+0.05,Maxmin EU,Ensemble EU,24,0.00826977838306302,,,insufficient contiguous coverage
+0.05,Maxmin EU,Always Abstain,6,-8.109446576699272e-05,,,insufficient contiguous coverage
+0.05,Maxmin EU,Always Abstain,12,-8.109446576699272e-05,,,insufficient contiguous coverage
+0.05,Maxmin EU,Always Abstain,24,-8.109446576699272e-05,,,insufficient contiguous coverage
+0.05,Minimax Regret,Ensemble EU,6,-0.00415934133960629,,,insufficient contiguous coverage
+0.05,Minimax Regret,Ensemble EU,12,-0.00415934133960629,,,insufficient contiguous coverage
+0.05,Minimax Regret,Ensemble EU,24,-0.00415934133960629,,,insufficient contiguous coverage
+0.05,Minimax Regret,Always Abstain,6,-0.012510214188436303,,,insufficient contiguous coverage
+0.05,Minimax Regret,Always Abstain,12,-0.012510214188436303,,,insufficient contiguous coverage
+0.05,Minimax Regret,Always Abstain,24,-0.012510214188436303,,,insufficient contiguous coverage

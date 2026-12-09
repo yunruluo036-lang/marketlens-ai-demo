@@ -1,0 +1,10 @@
+removed,remaining,rule,markets,changed,change_rate,participation
+Normalized Market,Logistic Regression | Gradient Boosting,Ensemble EU,404,55,0.13613861386138615,0.5668316831683168
+Normalized Market,Logistic Regression | Gradient Boosting,Maxmin EU,404,97,0.2400990099009901,0.25
+Normalized Market,Logistic Regression | Gradient Boosting,Minimax Regret,404,26,0.06435643564356436,0.5396039603960396
+Logistic Regression,Normalized Market | Gradient Boosting,Ensemble EU,404,103,0.25495049504950495,0.5866336633663366
+Logistic Regression,Normalized Market | Gradient Boosting,Maxmin EU,404,1,0.0024752475247524753,0.012376237623762377
+Logistic Regression,Normalized Market | Gradient Boosting,Minimax Regret,404,77,0.1905940594059406,0.5866336633663366
+Gradient Boosting,Normalized Market | Logistic Regression,Ensemble EU,404,141,0.349009900990099,0.29455445544554454
+Gradient Boosting,Normalized Market | Logistic Regression,Maxmin EU,404,13,0.03217821782178218,0.04207920792079208
+Gradient Boosting,Normalized Market | Logistic Regression,Minimax Regret,404,160,0.39603960396039606,0.29207920792079206

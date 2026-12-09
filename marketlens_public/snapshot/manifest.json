@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-09T19:36:20.936896+00:00",
+  "tables": {
+    "development": {
+      "source": "data/processed/market_observations.parquet",
+      "source_sha256": "131777b629827d378e6969f2cb882067c25383325e219f1d5c0caa535f6227a3",
+      "sha256": "4ef27c5f9288c794a7c81680dedf1ee3978aad528bee1b9580cc95885aa075af",
+      "rows": 8,
+      "columns": [
+        "day",
+        "markets",
+        "up_frequency",
+        "mean_up_price",
+        "mean_down_price"
+      ]
+    },
+    "holdout": {
+      "source": "reports/phase7/holdout.parquet",
+      "source_sha256": "90164192a3e8ad4e846823aff583c4d7cf472c4407e74bd0ac9dbe72384632a3",
+      "sha256": "32dcd97fc9bb4373a634ae96b4ccc0cee7037284ae7235288df35d8c10a9d481",
+      "rows": 30,
+      "columns": [
+        "day",
+        "markets",
+        "up_frequency",
+        "mean_up_price",
+        "mean_down_price"
+      ]
+    },
+    "models": {
+      "source": "reports/phase4/model_metrics.csv",
+      "source_sha256": "f40a6dd0b8da6338256f737adae7542e92ff0300f82a507a6f2bd0363dd93345",
+      "sha256": "0fd61c142441f6c99f2f231b5df1acad2a93347b6bf902f2ff8f7b9823425fd8",
+      "rows": 12,
+      "columns": [
+        "split",
+        "model",
+        "samples",
+        "accuracy",
+        "brier_score",
+        "log_loss",
+        "roc_auc"
+      ]
+    },
+    "holdout_models": {
+      "source": "reports/phase7/prediction_metrics.csv",
+      "source_sha256": "a854ecac57541e326a028ccdab95fe32924c145638c47855a8045080226f0d95",
+      "sha256": "443dab162e3d48bf6f4fedfd07bfda25e090e533c2801fdc96635326e56d2fd7",
+      "rows": 4,
+      "columns": [
+        "model",
+        "samples",
+        "accuracy",
+        "brier_score",
+        "log_loss",
+        "roc_auc"
+      ]
+    },
+    "eligibility": {
+      "source": "reports/phase5/eligibility.csv",
+      "source_sha256": "3ad80329be4952c82423176d97c85e59f1b9a482221c41c53e4bdff6e19bb6d2",
+      "sha256": "3ad80329be4952c82423176d97c85e59f1b9a482221c41c53e4bdff6e19bb6d2",
+      "rows": 3,
+      "columns": [
+        "model",
+        "brier",
+        "log_loss",
+        "gap_vs_market",
+        "eligible"
+      ]
+    },
+    "uncertainty": {
+      "source": "reports/phase5/candidate_sets.parquet",
+      "source_sha256": "a2634a266094163af10a37f00b067f972f234b7fed839c728db3d3288e9b7141",
+      "sha256": "7aca33b2e283e9f0c4aecdbc6eff2bcec3cac7ffe62d4bc4cb83bbfccc5943b8",
+      "rows": 1,
+      "columns": [
+        "markets",
+        "mean_range",
+        "max_range",
+        "direction_disagreement_rate",
+        "range_width",
+        "within_entropy",
+        "between_entropy"
+      ]
+    },
+    "decisions": {
+      "source": "reports/phase6/decision_summary.csv",
+      "source_sha256": "50fff195bef8dfcd001ea16e47fcb45319371858c345a6dcfdbcd56e77b08980",
+      "sha256": "b66c1ee5f5bbe88cebb5341dc0cadc28bed7427d3799408cf6e1020f4c3eff17",
+      "rows": 18,
+      "columns": [
+        "fee",
+        "rule",
+        "markets",
+        "up",
+        "down",
+        "abstain",
+        "participation",
+        "action_disagreement_vs_ensemble",
+        "total_simulated_payoff",
+        "abstain_forgone_ensemble",
+        "abstain_avoided_ensemble_loss"
+      ]
+    },
+    "sensitivity": {
+      "source": "reports/phase6/model_sensitivity.csv",
+      "source_sha256": "e8d8c8a5b46e2a0e64b01bff2ce019916026b18bf2797ccbe2faa32fed7f74ce",
+      "sha256": "e8d8c8a5b46e2a0e64b01bff2ce019916026b18bf2797ccbe2faa32fed7f74ce",
+      "rows": 9,
+      "columns": [
+        "removed",
+        "remaining",
+        "rule",
+        "markets",
+        "changed",
+        "change_rate",
+        "participation"
+      ]
+    },
+    "backtest": {
+      "source": "reports/phase7_1/backtest_summary_harmonized.csv",
+      "source_sha256": "17319b2d7f35cdd74b568b0cd48564f66d3dbf87f37d0872d50c479ca3205c1f",
+      "sha256": "f1ec421ade186e16ecedf410c83b4e5d7e73edbc2de9a1d418e7149ed1c33eea",
+      "rows": 21,
+      "columns": [
+        "fee",
+        "rule",
+        "markets",
+        "up",
+        "down",
+        "abstain",
+        "participation",
+        "action_disagreement_vs_ensemble",
+        "total_simulated_payoff",
+        "mean_payoff_per_market",
+        "mean_payoff_per_active",
+        "max_drawdown",
+        "payoff_std",
+        "downside_deviation",
+        "loss_market_rate",
+        "abstain_forgone_ensemble",
+        "abstain_avoided_ensemble_loss",
+        "policy_minus_ensemble"
+      ]
+    },
+    "regimes": {
+      "source": "reports/phase7/regimes.csv",
+      "source_sha256": "350b37fdf51a7589c5a2de34abdfcc90a5a0e40d346c13e3022c487b23a5897e",
+      "sha256": "350b37fdf51a7589c5a2de34abdfcc90a5a0e40d346c13e3022c487b23a5897e",
+      "rows": 126,
+      "columns": [
+        "regime_type",
+        "regime",
+        "fee",
+        "rule",
+        "markets",
+        "participation",
+        "mean_payoff",
+        "total_payoff"
+      ]
+    },
+    "coverage": {
+      "source": "reports/phase7_1/coverage.csv",
+      "source_sha256": "cca7bdbd1cce10ad549fbf9dad62c64330bb7fb2ed3f94085ff033156febd048",
+      "sha256": "cca7bdbd1cce10ad549fbf9dad62c64330bb7fb2ed3f94085ff033156febd048",
+      "rows": 3,
+      "columns": [
+        "block",
+        "observed",
+        "eligible_markets",
+        "excluded_short_segments",
+        "eligible_segments",
+        "total_segments",
+        "coverage_observed",
+        "possible_blocks",
+        "coverage_expected"
+      ]
+    },
+    "statistics": {
+      "source": "reports/phase7_1/paired_bootstrap_segmented.csv",
+      "source_sha256": "a0fd2fcff5fa5d22036e8f95e161c2b6d54427d81e48760d9b77465f7efd1a19",
+      "sha256": "ec8de35075149e86260f4566f1666a050118e2278c4b4e042903c3e05add0457",
+      "rows": 108,
+      "columns": [
+        "fee",
+        "rule",
+        "reference",
+        "block",
+        "full_mean",
+        "mean",
+        "lower",
+        "upper",
+        "status",
+        "eligible_markets",
+        "coverage_observed",
+        "coverage_expected"
+      ]
+    },
+    "rejections": {
+      "source": "reports/phase7_1/rejection_reasons.csv",
+      "source_sha256": "65a7d1c571bec5490f6caad562bd2ea192c2442a79a8d4cd370ac6ac2bafd33b",
+      "sha256": "65a7d1c571bec5490f6caad562bd2ea192c2442a79a8d4cd370ac6ac2bafd33b",
+      "rows": 2,
+      "columns": [
+        "reason",
+        "markets"
+      ]
+    },
+    "original_bootstrap": {
+      "source": "reports/phase7/paired_bootstrap.csv",
+      "source_sha256": "6adce1c7d379497dd22e2ae1f13b37a66d38302d17de45999c69e52b8b3c98e2",
+      "sha256": "6adce1c7d379497dd22e2ae1f13b37a66d38302d17de45999c69e52b8b3c98e2",
+      "rows": 108,
+      "columns": [
+        "fee",
+        "rule",
+        "reference",
+        "block",
+        "mean",
+        "lower",
+        "upper",
+        "status"
+      ]
+    },
+    "payoff_path": {
+      "source": "reports/phase7/backtest_results.parquet",
+      "source_sha256": "935dd651cb29a836a68484a4e539f74c1f32e1588b2d3ba51a8edc92acf3330b",
+      "sha256": "de1d189c683e3018f851a68b4a1e5b6b74538e73e5c823df495d9580da04e7a2",
+      "rows": 630,
+      "columns": [
+        "fee",
+        "rule",
+        "day",
+        "payoff",
+        "cumulative_payoff"
+      ]
+    }
+  },
+  "publication": "local export; review rights before public sharing"
+}
